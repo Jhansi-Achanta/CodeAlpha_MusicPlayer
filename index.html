@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Music Player</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="player">
+    <h2 id="title">Song Title</h2>
+    <p id="artist">Artist Name</p>
+
+    <!-- Playlist Dropdown -->
+    <select id="songSelect" onchange="selectSong(this.value)">
+        <option value="0">aata kavala</option>
+        <option value="1">ammadu lets do</option>
+        <option value="2">jai shimbo</option>
+        <option value="3">ammaye sannaga</option>
+        <option value="4">sye andrea</option>
+        <option value="5">cheliya cheliya</option>
+        <option value="6">ippatikinka</option>
+        <option value="7">pilla</option>
+        <option value="8">Na BC</option>
+        <option value="9">rathalu rathalu</option>
+        <option value="10">bad boys</option>
+        <option value="11">aduvari maatalaku</option>
+        <option value="12">ra ra rakkamma</option>
+        <option value="13">oo antava </option>
+        <option value="14">melikalu</option>
+        <option value="15">kaatama rayudu</option>
+        <option value="16">ringa ringa</option>
+        <option value="17">bhoogolalamantha</option>
+        <option value="18">aataBhoom badhal</option>
+        <option value="19">ellora shilpannni</option>
+        <option value="20">kurchi madapetti</option>
+        <option value="21">rabbaru gajulu</option>
+        <option value="22">raakasi raakasi</option>
+        <option value="23">My heart is beating</option>
+    </select>
+
+    <!-- Audio Element -->
+    <audio id="audio"></audio>
+
+    <!-- Controls -->
+    <div class="controls">
+        <button onclick="prevSong()">⏮</button>
+        <button onclick="playPause()">▶ / ⏸</button>
+        <button onclick="nextSong()">⏭</button>
+    </div>
+
+    <!-- Progress Bar -->
+    <input type="range" id="progress" value="0">
+
+    <!-- Volume Control -->
+    <div class="volume">
+        Volume
+        <input type="range" min="0" max="1" step="0.1"
+               onchange="setVolume(this.value)">
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
